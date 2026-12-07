@@ -1,7 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
-
 :root {
-  font-family: "DM Sans", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   color: #e9edf5;
   background: #0c1018;
   font-synthesis: none;
@@ -57,7 +55,7 @@ button {
   align-items: center;
   gap: 10px;
   color: #eef3fb;
-  font-family: "Manrope", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   font-size: 15px;
   font-weight: 800;
   letter-spacing: -0.5px;
@@ -87,7 +85,7 @@ button {
   align-items: center;
   gap: 8px;
   color: #aab4c3;
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 11px;
 }
 
@@ -111,7 +109,7 @@ button {
   align-items: center;
   gap: 9px;
   color: #9dacbd;
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 10px;
   letter-spacing: 1.5px;
 }
@@ -124,7 +122,7 @@ button {
 .hero h1 {
   margin: 19px 0 14px;
   color: #f2f5fa;
-  font-family: "Manrope", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   font-size: clamp(38px, 6vw, 58px);
   font-weight: 700;
   letter-spacing: -3.2px;
@@ -169,7 +167,7 @@ button {
 
 .section-kicker {
   color: #728196;
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 9px;
   letter-spacing: 1.45px;
 }
@@ -226,7 +224,7 @@ button {
   justify-content: space-between;
   margin-top: 9px;
   color: #748195;
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 10px;
 }
 
@@ -316,7 +314,7 @@ button {
   padding: 6px 9px;
   border: 1px solid currentColor;
   border-radius: 20px;
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 9px;
   text-transform: uppercase;
 }
@@ -355,7 +353,7 @@ button {
 .empty-result h3 {
   margin: 25px 0 7px;
   color: #d3dae5;
-  font-family: "Manrope", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   font-size: 14px;
 }
 
@@ -454,7 +452,7 @@ button {
 
 .trigger-heading > span {
   color: #758296;
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 9px;
 }
 
@@ -470,7 +468,7 @@ button {
   border: 1px solid currentColor;
   border-radius: 5px;
   background: rgba(255, 255, 255, 0.025);
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 10px;
 }
 
