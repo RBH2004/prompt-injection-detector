@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 
 const API_URL = "/api/scan";
 const MAX_HISTORY = 6;
