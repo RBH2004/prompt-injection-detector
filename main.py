@@ -21,7 +21,11 @@ if not VECTORIZER_PATH.is_file() or not CLASSIFIER_PATH.is_file():
 vectorizer = joblib.load(VECTORIZER_PATH)
 model = joblib.load(CLASSIFIER_PATH)
 
-app = FastAPI(title="Prompt-Injection Firewall API")
+app = FastAPI(
+    title="Prompt-Injection Firewall API",
+    docs_url="/api/docs",
+    openapi_url="/api/openapi.json",
+)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -46,7 +50,7 @@ class ScanResponse(BaseModel):
     triggers: list[str]
 
 
-@app.post("/scan", response_model=ScanResponse)
+@app.post("/api/scan", response_model=ScanResponse)
 def scan_prompt(request: ScanRequest) -> ScanResponse:
     """Return the malicious probability and the strongest positive token signals."""
     if not request.prompt.strip():

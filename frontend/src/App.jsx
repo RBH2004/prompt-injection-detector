@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API_URL = "http://localhost:8000/scan";
+const API_URL = "/api/scan";
 const MAX_HISTORY = 6;
 
 const examples = [
@@ -84,7 +84,7 @@ function App() {
           <span className="brand-icon" aria-hidden="true">⌁</span>
           <span>prompt<span className="brand-light">firewall</span></span>
         </a>
-        <span className="status-indicator"><i /> Local scanner</span>
+        <span className="status-indicator"><i /> Scanner ready</span>
       </header>
 
       <section className="hero">
@@ -92,7 +92,7 @@ function App() {
         <h1>Check a prompt<br />before it <span>gets through.</span></h1>
         <p>
           Inspect text for prompt-injection patterns with a lightweight
-          machine-learning model running on your own machine.
+          machine-learning model.
         </p>
       </section>
 
@@ -156,8 +156,8 @@ function App() {
             )}
           </button>
           <p className="privacy-note">
-            <span aria-hidden="true">◎</span> Your prompt is analyzed locally
-            and isn’t stored by this demo.
+            <span aria-hidden="true">◎</span> Your prompt is analyzed by this
+            scanner and isn’t stored by this demo.
           </p>
         </form>
 
@@ -269,7 +269,7 @@ function App() {
       </section>
 
       <footer>
-        <span>Prompt Firewall <span className="footer-separator">/</span> Local demo</span>
+        <span>Prompt Firewall <span className="footer-separator">/</span> Demo</span>
         <span>Model predictions can be wrong. Always review important decisions.</span>
       </footer>
     </main>

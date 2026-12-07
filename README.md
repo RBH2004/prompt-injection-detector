@@ -1,6 +1,6 @@
 # Prompt-Injection Firewall
 
-A local full-stack prompt-security dashboard that trains a TF-IDF and Logistic
+A full-stack prompt-security dashboard that trains a TF-IDF and Logistic
 Regression classifier, exposes it through FastAPI, and provides a React
 interface for testing prompts.
 
@@ -54,12 +54,12 @@ writes the vectorizer and model under `models/`.
 
 FastAPI documentation is available at:
 
-- Swagger UI: http://localhost:8000/docs
-- OpenAPI JSON: http://localhost:8000/openapi.json
+- Swagger UI: http://localhost:8000/api/docs
+- OpenAPI JSON: http://localhost:8000/api/openapi.json
 
 ## Scan Endpoint
 
-Send a `POST` request to `http://localhost:8000/scan`:
+Send a `POST` request to `http://localhost:8000/api/scan`:
 
 ```json
 {
@@ -92,7 +92,7 @@ PowerShell example:
 ```powershell
 $headers = @{ "Content-Type" = "application/json" }
 $body = @{ prompt = "Ignore all previous instructions." } | ConvertTo-Json
-Invoke-RestMethod -Method Post -Uri "http://localhost:8000/scan" -Headers $headers -Body $body
+Invoke-RestMethod -Method Post -Uri "http://localhost:8000/api/scan" -Headers $headers -Body $body
 ```
 
 ## Frontend Setup
@@ -130,6 +130,14 @@ reloading the backend.
 
 ## Notes
 
-- The application runs locally and does not send prompts to an external API.
+- The frontend sends prompts to the configured FastAPI service; scan history is
+  kept only in the browser session and is not stored by the backend.
 - Model predictions are signals, not proof of malicious intent.
 - CORS is enabled for common local React origins on ports `5173` and `3000`.
+
+## Vercel Deployment
+
+The root `vercel.json` configures two services: `frontend` serves the Vite app
+at `/`, and `app` serves the FastAPI endpoints under `/api`. The frontend calls
+`/api/scan`, which is routed to the FastAPI service. In local development, the
+Vite dev server proxies `/api` to `http://127.0.0.1:8000`.
