@@ -137,6 +137,8 @@ reloading the backend.
 
 ## Vercel Deployment
 
+Live app: https://prompt-injection-detector-kx7fikv9q-rbh10.vercel.app/
+
 The root `vercel.json` configures two services: `frontend` serves the Vite app
 at `/`, and `app` serves the FastAPI endpoints under `/api`. The frontend calls
 `/api/scan`, which is routed to the FastAPI service. In local development, the
