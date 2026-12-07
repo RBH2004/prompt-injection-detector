@@ -176,7 +176,7 @@ button {
 .history-heading h2 {
   margin: 6px 0 0;
   color: #e8edf5;
-  font-family: "Manrope", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   font-size: 17px;
   font-weight: 700;
   letter-spacing: -0.35px;
@@ -383,7 +383,7 @@ button {
 
 .score-value {
   margin-top: 4px;
-  font-family: "Manrope", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   font-size: 38px;
   font-weight: 700;
   letter-spacing: -1.7px;
@@ -503,7 +503,7 @@ button {
 
 .history-count {
   color: #758296;
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 10px;
 }
 
@@ -548,7 +548,7 @@ button {
 
 .history-score {
   flex: 0 0 auto;
-  font-family: "DM Mono", monospace;
+  font-family: Consolas, "Courier New", monospace;
   font-size: 10px;
 }
 

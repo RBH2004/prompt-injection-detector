@@ -57,7 +57,7 @@ def scan_prompt(request: ScanRequest) -> ScanResponse:
     risk_score = float(model.predict_proba(features)[0][malicious_class_index])
 
     feature_names = vectorizer.get_feature_names_out()
-    coefficients = model.coef_[malicious_class_index]
+    coefficients = model.coef_[0]
     row = features.tocsr()
     contributions = [
         (feature_names[feature_index], float(value * coefficients[feature_index]))

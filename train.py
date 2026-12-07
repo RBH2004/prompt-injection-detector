@@ -33,6 +33,8 @@ def main() -> None:
 
     original_rows = len(data)
     data = data.dropna(subset=["prompt", "isMalicious"]).copy()
+    nonblank_prompts = data["prompt"].astype(str).str.strip().ne("")
+    data = data.loc[nonblank_prompts].copy()
     dropped_rows = original_rows - len(data)
     if dropped_rows:
         print(f"Dropped {dropped_rows} row(s) with missing prompts or labels.")
